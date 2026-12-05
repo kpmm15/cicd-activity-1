@@ -1,0 +1,3 @@
+Name: Kenneth Paul Magno (KP)
+Section: BSIS-3C
+Activity: Intro to CI/CD - Activity 1 (Git Basics)
